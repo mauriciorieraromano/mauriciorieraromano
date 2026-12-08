@@ -1,16 +1,21 @@
-## Hi there 👋
+# Mauricio Riera
 
-<!--
-**mauriciorieraromano/mauriciorieraromano** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems Engineer | Full Stack Developer** · La Paz, Bolivia
 
-Here are some ideas to get you started:
+Over 10 years of experience in software development, database administration, IT infrastructure and technical team leadership.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** PHP, Java, Python
+- **Frameworks and runtimes:** Laravel, Angular, Node.js
+- **Databases:** MySQL, SQL Server, Oracle
+- **Infrastructure:** Linux, Windows Server, Apache, JBoss
+
+## Demo projects
+
+- [task-manager](https://github.com/mauriciorieraromano/task-manager): REST API with Node.js and SQLite, plain JavaScript front end
+- [portfolio-projects](https://github.com/mauriciorieraromano/portfolio-projects): PHP, Java, Python, TypeScript and SQL
+
+---
+
+**En español:** Ingeniero de Sistemas y desarrollador Full Stack, con más de 10 años de experiencia en desarrollo de software, bases de datos, infraestructura TI y liderazgo de equipos técnicos.
+
+Spanish: native · English: intermediate · [LinkedIn](https://www.linkedin.com/in/mauricio-riera-dev/)
